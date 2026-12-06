@@ -18,7 +18,7 @@ tags:
   - Associative Memory
 ---
 
-\[[Paper](https://arxiv.org/abs/2608.19491v2)\] \[[Code](https://github.com/euijinh/ak-momentum)\] \[[NeurIPS](https://neurips.cc/virtual/2026/poster/151284)\] \[[Poster](/files/ak-momentum-neurips2026-poster.pdf)\] \[[X thread]([YOUR_THREAD_URL](https://x.com/_euijinh/status/2116183352655134875?a=qnMDQSPrJ0iwZUMU_9s&s=46))\] \[[BibTeX](#bibtex)\]
+\[[Paper](https://arxiv.org/abs/2608.19491v2)\] \[[Code](https://github.com/euijinh/ak-momentum)\] \[[NeurIPS](https://neurips.cc/virtual/2026/poster/151284)\] \[[Poster](/files/ak-momentum-neurips2026-poster.pdf)\] \[[X thread](https://x.com/_euijinh/status/2116183352655134875)\] \[[BibTeX](#bibtex)\]
 
 > Conventional momentum forgets past gradients uniformly across input directions. **Activation-Keyed Momentum (AK-Momentum)** instead treats momentum as an associative memory of input activations and output-side errors, using the delta rule to selectively refresh stored associations, yielding direction-dependent forgetting and implicit input-side preconditioning.
 > 
